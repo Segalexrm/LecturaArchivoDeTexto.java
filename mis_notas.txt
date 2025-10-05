@@ -1,0 +1,4 @@
+La práctica constante ayuda a dominar la programación.
+Hoy aprendí algo en Java.
+Podría organizar mis calendario con java.
+Se aproximan los examenes.
